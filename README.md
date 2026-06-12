@@ -28,4 +28,4 @@ Día 3: Mural de Maguito
 
 ## Solución
 
-![demo-solution](https://i.imgur.com/JU5su0L.gif)
+Descargar o clonar el repo y correr de forma local el proyecto!
